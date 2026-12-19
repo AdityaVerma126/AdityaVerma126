@@ -152,22 +152,12 @@ A similarity-based book recommendation project.
 </div>
 
 ---
+## 🧊 3D GitHub Contributions
 
-## 🐍 Contribution Snake
+My GitHub contribution activity visualized in 3D.
 
-The snake graphic is generated automatically by the GitHub Actions workflow in `.github/workflows/snake.yml`. The workflow publishes the generated SVGs to the `output` branch.
+\<div align="center">   \<img src="./profile-3d-contrib/profile-green-animate.svg" alt="3D GitHub contribution calendar" width="100%" /> \</div>
 
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AdityaVerma126/AdityaVerma126/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AdityaVerma126/AdityaVerma126/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/AdityaVerma126/AdityaVerma126/output/github-contribution-grid-snake.svg" />
-</picture>
-
-</div>
-
----
 
 ## 🤝 Connect With Me
 
