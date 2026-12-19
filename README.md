@@ -152,13 +152,16 @@ A similarity-based book recommendation project.
 </div>
 
 ---
+
 ## 🧊 3D GitHub Contributions
 
 My GitHub contribution activity visualized in 3D.
 
-\<div align="center">   \<img src="./profile-3d-contrib/profile-green-animate.svg" alt="3D GitHub contribution calendar" width="100%" /> \</div>
+<div align="center">
+  <img src="./profile-3d-contrib/profile-green-animate.svg" alt="3D GitHub contribution calendar" width="100%" />
+</div>
 
-
+---
 ## 🤝 Connect With Me
 
 <div align="center">
